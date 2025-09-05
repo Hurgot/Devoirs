@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33815.320
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "libPizza", "libPizza\libPizza.csproj", "{C0125BF9-8D57-4064-8983-FB2A00047EF7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cslPizza", "cslPizza\cslPizza.csproj", "{0D2BED63-0E65-42D5-9EF1-B45D815F6F17}"
+	ProjectSection(ProjectDependencies) = postProject
+		{C0125BF9-8D57-4064-8983-FB2A00047EF7} = {C0125BF9-8D57-4064-8983-FB2A00047EF7}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C0125BF9-8D57-4064-8983-FB2A00047EF7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0125BF9-8D57-4064-8983-FB2A00047EF7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0125BF9-8D57-4064-8983-FB2A00047EF7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0125BF9-8D57-4064-8983-FB2A00047EF7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D2BED63-0E65-42D5-9EF1-B45D815F6F17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D2BED63-0E65-42D5-9EF1-B45D815F6F17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D2BED63-0E65-42D5-9EF1-B45D815F6F17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D2BED63-0E65-42D5-9EF1-B45D815F6F17}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03130008-AE75-40BD-A880-8D0D4867AAF9}
+	EndGlobalSection
+EndGlobal

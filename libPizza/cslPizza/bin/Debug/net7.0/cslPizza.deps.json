@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "cslPizza/1.0.0": {
+        "dependencies": {
+          "libPizza": "1.0.0"
+        },
+        "runtime": {
+          "cslPizza.dll": {}
+        }
+      },
+      "libPizza/1.0.0": {
+        "runtime": {
+          "libPizza.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "cslPizza/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "libPizza/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

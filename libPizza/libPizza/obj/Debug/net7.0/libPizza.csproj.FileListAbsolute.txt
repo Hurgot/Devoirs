@@ -1,0 +1,12 @@
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\bin\Debug\net7.0\libPizza.deps.json
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\bin\Debug\net7.0\libPizza.dll
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\bin\Debug\net7.0\libPizza.pdb
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\obj\Debug\net7.0\libPizza.csproj.AssemblyReference.cache
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\obj\Debug\net7.0\libPizza.GeneratedMSBuildEditorConfig.editorconfig
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\obj\Debug\net7.0\libPizza.AssemblyInfoInputs.cache
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\obj\Debug\net7.0\libPizza.AssemblyInfo.cs
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\obj\Debug\net7.0\libPizza.csproj.CoreCompileInputs.cache
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\obj\Debug\net7.0\libPizza.dll
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\obj\Debug\net7.0\refint\libPizza.dll
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\obj\Debug\net7.0\libPizza.pdb
+E:\2eme Annee\DevAppli\TP1\libPizza\libPizza\obj\Debug\net7.0\ref\libPizza.dll
